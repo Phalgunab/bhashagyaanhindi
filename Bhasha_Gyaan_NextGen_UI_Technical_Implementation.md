@@ -30,7 +30,7 @@ The website feels like a premium educator's personal brand, not a conventional t
 2. **Distinctive Typography:** Distinctive through Fraunces serif headings, Manrope body text, and Noto Sans Devanagari script.
 3. **Subtle Motion:** Powered by Motion for React with full `reducedMotion="user"` and `prefers-reduced-motion` support.
 4. **Bilingual Capability:** Seamless dual-linguistic version with persistent language preference (`localStorage`).
-5. **Verified Contact Paths:** Direct WhatsApp integration to verified number (`+65 8832 1025`) and verified destination email (`aarushi.mundra@gmail.com`).
+5. **Verified Contact Paths:** Direct WhatsApp integration to verified number (`+65 9021 4190`) and verified destination email (`abha73@gmail.com`).
 6. **Lightweight & Responsive:** Mobile-first layout with zero layout shifts and unobstructed touch targets.
 
 ### 1.3 Verified content and business rules
@@ -42,8 +42,8 @@ The website feels like a premium educator's personal brand, not a conventional t
 - **Learning areas:** Fundamentals & pronunciation, vocabulary & grammar, reading & writing, reading comprehension, creative & essay writing, spoken Hindi & communication, board-specific academic coaching, and examination preparation.
 - **Online classes:** Available worldwide. Scheduling and availability are discussed during enquiry.
 - **Offline classes:** Take place exclusively **at Abha Mundra's residence**. Students must travel to her residence. She does not visit students or provide home visits. The exact location is shared privately after enquiry.
-- **WhatsApp:** `+65 8832 1025` (Click-to-Chat: `https://wa.me/6588321025`).
-- **Email:** `aarushi.mundra@gmail.com`.
+- **WhatsApp:** `+65 9021 4190` (Click-to-Chat: `https://wa.me/6590214190`).
+- **Email:** `abha73@gmail.com`.
 
 ---
 
@@ -150,14 +150,14 @@ html[lang="hi"] .hero-headline {
   - *Offline:* Explicitly states classes take place exclusively at Abha Mundra's residence; students must travel; home visits not available.
   - *Not sure yet:* Reassures students that learning goals can be shared to determine the best format.
 - **Anti-Spam:** Visually hidden honeypot field (`websiteUrl`).
-- **Direct Communication Sidebar:** WhatsApp Click-to-Chat button (`+65 8832 1025`) and direct email link (`aarushi.mundra@gmail.com`).
+- **Direct Communication Sidebar:** WhatsApp Click-to-Chat button (`+65 9021 4190`) and direct email link (`abha73@gmail.com`).
 
 ### 4.4 Footer
 
 - **Streamlining Decision:** Removed redundant `#### Navigation` link column to keep the footer compact.
 - **Two-Column Layout:**
   - **Left:** Bhasha Gyaan branding, Abha Mundra attribution, and concise brand description.
-  - **Right:** Direct connect links (WhatsApp: `+65 8832 1025` and Email: `aarushi.mundra@gmail.com`).
+  - **Right:** Direct connect links (WhatsApp: `+65 9021 4190` and Email: `abha73@gmail.com`).
 - **Bottom Bar:** Copyright notice and accessible **Back to top ↑** button.
 - **Safe Margin:** `5.25rem` bottom padding on mobile to guarantee the floating WhatsApp button never obstructs footer links.
 

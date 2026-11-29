@@ -1,11 +1,11 @@
 import React from 'react';
-import { BookOpen, GraduationCap } from 'lucide-react';
+import { BookOpen, GraduationCap, Award, CheckCircle2 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { Reveal } from '../components/Reveal';
 
 export const AboutSection: React.FC = () => {
-  const { content } = useLanguage();
-  const { about } = content;
+  const { content, language } = useLanguage();
+  const { about, brand } = content;
 
   return (
     <section id={about.sectionId} className="section about-section" aria-label="About and Expertise">
@@ -19,6 +19,47 @@ export const AboutSection: React.FC = () => {
               <span className="desktop-text">{about.subtitle}</span>
               <span className="mobile-text">{about.subtitleMobile}</span>
             </p>
+          </div>
+        </Reveal>
+
+        {/* Educator Profile & Portrait Card */}
+        <Reveal delay={0.1}>
+          <div className="about-profile-card">
+            <div className="about-portrait-frame">
+              <div className="about-portrait-backdrop" aria-hidden="true" />
+              <img
+                src="/portrait.png"
+                alt={language === 'hi' ? 'आभा मूंदड़ा, हिंदी भाषा शिक्षिका' : 'Abha Mundra, Hindi Language Educator'}
+                className="about-portrait-img"
+                width={400}
+                height={400}
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div className="about-profile-info">
+              <div className="about-profile-badges">
+                <span className="profile-pill-exp">{brand.experienceYears}</span>
+                <span className="profile-pill-cert">
+                  <Award size={14} aria-hidden="true" />
+                  <span>{language === 'hi' ? 'कैम्ब्रिज प्रमाणित' : 'Cambridge Certified'}</span>
+                </span>
+              </div>
+              <h3 className="about-profile-name editorial-heading">{brand.tutorName}</h3>
+              <p className="about-profile-title">{brand.tutorTitle}</p>
+              <p className="about-profile-bio">
+                <span className="desktop-text">{about.tutorBio}</span>
+                <span className="mobile-text">{about.tutorBioMobile}</span>
+              </p>
+              <ul className="about-credentials-list" aria-label="Professional credentials">
+                {about.profileHighlights.map((highlight, idx) => (
+                  <li key={idx} className="about-credential-item">
+                    <CheckCircle2 size={16} aria-hidden="true" />
+                    <span>{highlight}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </Reveal>
 

@@ -262,9 +262,9 @@ export const websiteContentEn: WebsiteContent = {
       "Get in touch directly to discuss your curriculum, schedule preferences, and learning objectives.",
     subtitleMobile:
       "Connect directly to discuss curriculum, schedule, and learning goals.",
-    whatsappNumber: "6588321025",
-    displayWhatsApp: "+65 8832 1025",
-    email: "aarushi.mundra@gmail.com",
+    whatsappNumber: "6590214190",
+    displayWhatsApp: "+65 9021 4190",
+    email: "abha73@gmail.com",
     prefilledWhatsAppMessage:
       "Hello! I am interested in Hindi classes at Bhasha Gyaan. Could you please share more details about your courses and availability?",
     formLabels: {
@@ -273,7 +273,7 @@ export const websiteContentEn: WebsiteContent = {
       email: "Email Address",
       emailPlaceholder: "name@example.com",
       phone: "WhatsApp / Contact Number",
-      phonePlaceholder: "+65 8832 1025",
+      phonePlaceholder: "+65 9021 4190",
       curriculum: "Curriculum",
       learningMode: "Learning Mode",
       modeOnline: "Online Classes",
@@ -476,9 +476,9 @@ export const websiteContentHi: WebsiteContent = {
       "अपने पाठ्यक्रम, समय-सारणी एवं सीखने के लक्ष्यों पर चर्चा करने के लिए सीधे संपर्क करें।",
     subtitleMobile:
       "पाठ्यक्रम, समय एवं सीखने के लक्ष्यों पर चर्चा के लिए संपर्क करें।",
-    whatsappNumber: "6588321025",
-    displayWhatsApp: "+65 8832 1025",
-    email: "aarushi.mundra@gmail.com",
+    whatsappNumber: "6590214190",
+    displayWhatsApp: "+65 9021 4190",
+    email: "abha73@gmail.com",
     prefilledWhatsAppMessage:
       "नमस्ते! मैं भाषा ज्ञान में हिंदी कक्षाओं के संबंध में जानकारी प्राप्त करना चाहता/चाहती हूँ। कृपया पाठ्यक्रम और समय की उपलब्धता साझा करें।",
     formLabels: {
@@ -487,7 +487,7 @@ export const websiteContentHi: WebsiteContent = {
       email: "ईमेल पता",
       emailPlaceholder: "name@example.com",
       phone: "व्हाट्सएप / संपर्क नंबर",
-      phonePlaceholder: "+65 8832 1025",
+      phonePlaceholder: "+65 9021 4190",
       curriculum: "पाठ्यक्रम",
       learningMode: "अध्ययन का माध्यम",
       modeOnline: "ऑनलाइन कक्षाएं",
