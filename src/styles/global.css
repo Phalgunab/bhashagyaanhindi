@@ -561,34 +561,6 @@ p.desktop-text, div.desktop-text {
   gap: 0.85rem;
 }
 
-.about-profile-badges {
-  display: flex;
-  align-items: center;
-  gap: 0.65rem;
-  flex-wrap: wrap;
-}
-
-.profile-pill-exp {
-  background-color: var(--color-coral);
-  color: var(--color-white);
-  font-size: 0.8125rem;
-  font-weight: 700;
-  padding: 0.25rem 0.75rem;
-  border-radius: var(--radius-pill);
-}
-
-.profile-pill-cert {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  background-color: var(--color-blue-subtle);
-  color: var(--color-blue);
-  font-size: 0.8125rem;
-  font-weight: 700;
-  padding: 0.25rem 0.75rem;
-  border-radius: var(--radius-pill);
-}
-
 .about-profile-name {
   font-size: clamp(1.6rem, 2.8vw, 2.1rem);
   color: var(--color-blue);
@@ -1335,10 +1307,6 @@ p.desktop-text, div.desktop-text {
 
   .about-portrait-backdrop {
     inset: 6px -6px -6px 6px;
-  }
-
-  .about-profile-badges {
-    justify-content: center;
   }
 
   .about-profile-name {

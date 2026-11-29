@@ -1,5 +1,5 @@
 import React from 'react';
-import { BookOpen, GraduationCap, Award, CheckCircle2 } from 'lucide-react';
+import { BookOpen, GraduationCap, CheckCircle2 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { Reveal } from '../components/Reveal';
 
@@ -38,13 +38,6 @@ export const AboutSection: React.FC = () => {
               />
             </div>
             <div className="about-profile-info">
-              <div className="about-profile-badges">
-                <span className="profile-pill-exp">{brand.experienceYears}</span>
-                <span className="profile-pill-cert">
-                  <Award size={14} aria-hidden="true" />
-                  <span>{language === 'hi' ? 'कैम्ब्रिज प्रमाणित' : 'Cambridge Certified'}</span>
-                </span>
-              </div>
               <h3 className="about-profile-name editorial-heading">{brand.tutorName}</h3>
               <p className="about-profile-title">{brand.tutorTitle}</p>
               <p className="about-profile-bio">
