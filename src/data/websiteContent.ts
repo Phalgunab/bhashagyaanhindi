@@ -29,6 +29,7 @@ export interface WebsiteContent {
     enquireNow: string;
   };
   hero: {
+    kicker: string;
     headlineLine1: string;
     headlineLine2: string;
     headline: string;
@@ -123,7 +124,7 @@ export interface WebsiteContent {
 
 export const websiteContentEn: WebsiteContent = {
   brand: {
-    name: "Bhasha Gyaan",
+    name: "Hindi with Abha",
     attribution: "Bhasha Gyaan by Abha Mundra",
     tutorName: "Abha Mundra",
     tutorTitle: "Hindi Language Educator",
@@ -139,6 +140,7 @@ export const websiteContentEn: WebsiteContent = {
     enquireNow: "Enquire Now",
   },
   hero: {
+    kicker: "Hindi with Abha • Bhasha Gyaan",
     headlineLine1: "Discover the beauty of Hindi.",
     headlineLine2: "Speak it. Read it. Live it.",
     headline: "Discover the beauty of Hindi. Speak it. Read it. Live it.",
@@ -320,7 +322,7 @@ export const websiteContentEn: WebsiteContent = {
     },
   },
   footer: {
-    brand: "Bhasha Gyaan",
+    brand: "Hindi with Abha",
     attribution: "Bhasha Gyaan by Abha Mundra",
     tutorName: "Abha Mundra",
     tutorTitle: "Hindi Language Educator",
@@ -331,14 +333,14 @@ export const websiteContentEn: WebsiteContent = {
     navHeading: "Navigation",
     connectHeading: "Connect",
     backToTop: "Back to top ↑",
-    copyright: "© " + new Date().getFullYear() + " Bhasha Gyaan. All rights reserved.",
+    copyright: "© " + new Date().getFullYear() + " Hindi with Abha (Bhasha Gyaan). All rights reserved.",
   },
 };
 
 export const websiteContentHi: WebsiteContent = {
   brand: {
-    name: "भाषा ज्ञान",
-    attribution: "आभा मूंदड़ा द्वारा भाषा ज्ञान",
+    name: "हिन्दी विद आभा",
+    attribution: "भाषा ज्ञान • आभा मूंदड़ा द्वारा",
     tutorName: "आभा मूंदड़ा",
     tutorTitle: "हिंदी भाषा शिक्षिका",
     experienceYears: "२०+ वर्ष",
@@ -353,6 +355,7 @@ export const websiteContentHi: WebsiteContent = {
     enquireNow: "अभी संपर्क करें",
   },
   hero: {
+    kicker: "हिन्दी विद आभा • भाषा ज्ञान",
     headlineLine1: "हिंदी की सुंदरता को जानें।",
     headlineLine2: "बोलें। पढ़ें। जिएं।",
     headline: "हिंदी की सुंदरता को जानें। बोलें। पढ़ें। जिएं।",
@@ -534,8 +537,8 @@ export const websiteContentHi: WebsiteContent = {
     },
   },
   footer: {
-    brand: "भाषा ज्ञान",
-    attribution: "आभा मूंदड़ा द्वारा भाषा ज्ञान",
+    brand: "हिन्दी विद आभा",
+    attribution: "भाषा ज्ञान • आभा मूंदड़ा द्वारा",
     tutorName: "आभा मूंदड़ा",
     tutorTitle: "हिंदी भाषा शिक्षिका",
     description:
@@ -545,7 +548,7 @@ export const websiteContentHi: WebsiteContent = {
     navHeading: "नेविगेशन",
     connectHeading: "संपर्क सूत्र",
     backToTop: "शीर्ष पर जाएं ↑",
-    copyright: "© " + new Date().getFullYear() + " भाषा ज्ञान। सर्वाधिकार सुरक्षित।",
+    copyright: "© " + new Date().getFullYear() + " हिन्दी विद आभा (Bhasha Gyaan)। सर्वाधिकार सुरक्षित।",
   },
 };
 

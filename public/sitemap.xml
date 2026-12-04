@@ -1,9 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.hindiwithabha.com/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.hindiwithabha.com/portrait.png</image:loc>
+      <image:title>Abha Mundra - Hindi with Abha (Bhasha Gyaan)</image:title>
+      <image:caption>Abha Mundra, Certified Hindi Language Educator with 20+ years of teaching experience</image:caption>
+    </image:image>
   </url>
 </urlset>

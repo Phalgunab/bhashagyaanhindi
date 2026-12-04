@@ -17,6 +17,16 @@ export const HeroSection: React.FC = () => {
 
       <div className="container">
         <div className="hero-content">
+          <motion.div
+            className="section-tag"
+            style={{ marginBottom: "1rem" }}
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+          >
+            {hero.kicker}
+          </motion.div>
+
           <motion.h1
             className="hero-headline editorial-heading"
             initial="hidden"

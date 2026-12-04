@@ -69,7 +69,7 @@ export const Navbar: React.FC = () => {
       />
       <div className="container">
         {/* Brand */}
-        <a href="#home" className="brand-link" aria-label="Bhasha Gyaan Home">
+        <a href="#home" className="brand-link" aria-label={`${content.brand.name} Home`}>
           <span className="brand-title">{content.brand.name}</span>
           <span className="brand-sub">{content.brand.attribution}</span>
         </a>

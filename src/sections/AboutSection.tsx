@@ -29,7 +29,7 @@ export const AboutSection: React.FC = () => {
               <div className="about-portrait-backdrop" aria-hidden="true" />
               <img
                 src="/portrait.png"
-                alt={language === 'hi' ? 'आभा मूंदड़ा, हिंदी भाषा शिक्षिका' : 'Abha Mundra, Hindi Language Educator'}
+                alt={language === 'hi' ? 'आभा मूंदड़ा - हिंदी भाषा शिक्षिका, हिन्दी विद आभा (भाषा ज्ञान)' : 'Abha Mundra - Certified Hindi Educator at Hindi with Abha (Bhasha Gyaan)'}
                 className="about-portrait-img"
                 width={400}
                 height={400}
