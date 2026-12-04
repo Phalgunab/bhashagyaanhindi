@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bhashagyaan.com/sitemap.xml
+Sitemap: https://www.hindiwithabha.com/sitemap.xml
